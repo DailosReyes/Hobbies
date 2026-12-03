@@ -90,6 +90,13 @@ main {
   border-radius: 12px;
   padding: 1.75rem;
   transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.tags {
+  margin-top: auto;
+  padding-top: 1rem;
 }
 
 .card:hover {
